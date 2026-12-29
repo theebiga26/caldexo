@@ -1,0 +1,6 @@
+{
+  "name": "Caldexo",
+  "description": "Web-based data streaming management and anomaly detection platform for industrial operations, IoT administrators, and data engineers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

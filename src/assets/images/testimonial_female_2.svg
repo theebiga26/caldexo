@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" fill="none">
+  <defs>
+    <linearGradient id="bgF2" x1="0" y1="0" x2="320" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EEF5F7"/>
+      <stop offset="100%" stop-color="#D7E6EC"/>
+    </linearGradient>
+    <linearGradient id="blazerF2" x1="70" y1="220" x2="250" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E3A5F"/>
+      <stop offset="100%" stop-color="#102A43"/>
+    </linearGradient>
+    <linearGradient id="skin4" x1="125" y1="80" x2="195" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D09364"/>
+      <stop offset="100%" stop-color="#B17347"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="320" fill="url(#bgF2)"/>
+  <rect x="26" y="28" width="120" height="170" rx="6" fill="#FFFFFF" fill-opacity="0.6"/>
+  <circle cx="264" cy="210" r="36" fill="#087E8B" fill-opacity="0.14"/>
+  <g transform="translate(40, 40)">
+    <path d="M72 96 C70 54, 96 38, 120 38 C146 38, 170 54, 168 96 L174 186 C168 196, 154 200, 144 198 L96 198 C86 200, 72 196, 66 186 Z" fill="#18181B"/>
+    <path d="M22 280 C28 218, 62 194, 96 188 L144 188 C178 194, 212 218, 218 280 Z" fill="url(#blazerF2)"/>
+    <path d="M96 188 L120 250 L144 188 Z" fill="#FFFFFF"/>
+    <path d="M104 156 L104 192 C110 198, 130 198, 136 192 L136 156 Z" fill="#A96C42"/>
+    <path d="M84 96 C84 58, 156 58, 156 96 L154 134 C152 158, 136 168, 120 168 C104 168, 88 158, 86 134 Z" fill="url(#skin4)"/>
+    <path d="M82 100 C84 62, 106 48, 126 50 C148 52, 160 70, 158 100 C150 82, 138 72, 122 72 C104 72, 92 82, 82 100 Z" fill="#18181B"/>
+    <path d="M96 98 Q105 95 113 98" stroke="#18181B" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M128 98 Q136 95 144 98" stroke="#18181B" stroke-width="2.2" stroke-linecap="round"/>
+    <ellipse cx="105" cy="110" rx="4" ry="3" fill="#0F172A"/>
+    <ellipse cx="136" cy="110" rx="4" ry="3" fill="#0F172A"/>
+    <circle cx="106" cy="109" r="1" fill="#FFFFFF"/>
+    <circle cx="137" cy="109" r="1" fill="#FFFFFF"/>
+    <path d="M121 109 L123 126 L117 129" stroke="#925A34" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M108 142 Q120 151 133 142" stroke="#7A3D34" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1E33"/>
+      <stop offset="100%" stop-color="#143554"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="160" y1="120" x2="640" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#35B7C9" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#087E8B" stop-opacity="0.04"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#grid)"/>
+  <circle cx="400" cy="285" r="240" fill="url(#glow)"/>
+
+  <!-- Sensor Node Column (Left) -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+    <rect x="64" y="108" width="184" height="84" rx="8" fill="#102A43" stroke="#2B4C6F" stroke-width="1.5"/>
+    <circle cx="88" cy="134" r="5" fill="#16A34A"/>
+    <text x="102" y="138" fill="#FFFFFF" font-size="13" font-weight="600">PLC-LINE-A1</text>
+    <text x="84" y="160" fill="#94A3B8" font-size="11">OPC-UA · 4840/tcp</text>
+    <text x="84" y="177" fill="#35B7C9" font-size="11">142.8 Hz · ACTIVE</text>
+
+    <rect x="64" y="226" width="184" height="84" rx="8" fill="#102A43" stroke="#2B4C6F" stroke-width="1.5"/>
+    <circle cx="88" cy="252" r="5" fill="#16A34A"/>
+    <text x="102" y="256" fill="#FFFFFF" font-size="13" font-weight="600">EDGE-GW-04</text>
+    <text x="84" y="278" fill="#94A3B8" font-size="11">MQTT TLS · 8883</text>
+    <text x="84" y="295" fill="#35B7C9" font-size="11">24 Sensors · SYNCED</text>
+
+    <rect x="64" y="344" width="184" height="84" rx="8" fill="#102A43" stroke="#2B4C6F" stroke-width="1.5"/>
+    <circle cx="88" cy="370" r="5" fill="#F59E0B"/>
+    <text x="102" y="374" fill="#FFFFFF" font-size="13" font-weight="600">SCADA-BRIDGE-2</text>
+    <text x="84" y="396" fill="#94A3B8" font-size="11">Modbus TCP · 502</text>
+    <text x="84" y="413" fill="#F59E0B" font-size="11">19.4 ms · BUFFERING</text>
+  </g>
+
+  <!-- Data Bus Connectors -->
+  <path d="M 248 150 C 300 150, 295 238, 344 238" stroke="#35B7C9" stroke-width="2" stroke-dasharray="5 4"/>
+  <path d="M 248 268 L 344 268" stroke="#35B7C9" stroke-width="2.5"/>
+  <path d="M 248 386 C 300 386, 295 298, 344 298" stroke="#F59E0B" stroke-width="2" stroke-dasharray="5 4"/>
+  <circle cx="344" cy="238" r="4" fill="#35B7C9"/>
+  <circle cx="344" cy="268" r="4" fill="#35B7C9"/>
+  <circle cx="344" cy="298" r="4" fill="#F59E0B"/>
+
+  <!-- Central Industrial IoT Gateway Rack -->
+  <g>
+    <rect x="344" y="96" width="392" height="348" rx="10" fill="#0F2740" stroke="#35B7C9" stroke-opacity="0.5" stroke-width="1.5"/>
+    <rect x="344" y="96" width="392" height="42" rx="10" fill="#173859"/>
+    <rect x="344" y="126" width="392" height="12" fill="#173859"/>
+    <circle cx="368" cy="117" r="4.5" fill="#35B7C9"/>
+    <text x="382" y="122" fill="#FFFFFF" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600">CALDEXO EDGE REGISTRY · DIN-RACK 01</text>
+
+    <!-- DIN Rail Module 1 -->
+    <rect x="366" y="158" width="166" height="118" rx="6" fill="#102A43" stroke="#2B4C6F" stroke-width="1.2"/>
+    <rect x="378" y="170" width="52" height="16" rx="3" fill="#087E8B" fill-opacity="0.25" stroke="#35B7C9" stroke-opacity="0.4"/>
+    <text x="386" y="182" fill="#35B7C9" font-family="ui-monospace, monospace" font-size="10">INGEST</text>
+    <text x="378" y="206" fill="#FFFFFF" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600">Thermal Array</text>
+    <text x="378" y="226" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="12">68.4 °C avg</text>
+    <rect x="378" y="242" width="142" height="6" rx="3" fill="#1B3B5A"/>
+    <rect x="378" y="242" width="96" height="6" rx="3" fill="#35B7C9"/>
+    <text x="378" y="264" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">128 streams mapped</text>
+
+    <!-- DIN Rail Module 2 -->
+    <rect x="548" y="158" width="166" height="118" rx="6" fill="#102A43" stroke="#2B4C6F" stroke-width="1.2"/>
+    <rect x="560" y="170" width="58" height="16" rx="3" fill="#16A34A" fill-opacity="0.2" stroke="#16A34A" stroke-opacity="0.5"/>
+    <text x="567" y="182" fill="#4ADE80" font-family="ui-monospace, monospace" font-size="10">ONLINE</text>
+    <text x="560" y="206" fill="#FFFFFF" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600">Pressure &amp; Flow</text>
+    <text x="560" y="226" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="12">6.42 bar · 42 L/m</text>
+    <rect x="560" y="242" width="142" height="6" rx="3" fill="#1B3B5A"/>
+    <rect x="560" y="242" width="118" height="6" rx="3" fill="#16A34A"/>
+    <text x="560" y="264" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">0 schema mismatches</text>
+
+    <!-- Lower Status Bar inside Rack -->
+    <rect x="366" y="294" width="348" height="126" rx="6" fill="#0B1E33" stroke="#2B4C6F" stroke-width="1.2"/>
+    <text x="382" y="318" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">GATEWAY HEALTH &amp; PORT TELEMETRY</text>
+    <g transform="translate(382, 336)">
+      <rect x="0" y="0" width="44" height="32" rx="4" fill="#173859" stroke="#35B7C9" stroke-opacity="0.5"/>
+      <circle cx="12" cy="11" r="3" fill="#16A34A"/>
+      <text x="8" y="25" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9">ETH0</text>
+
+      <rect x="54" y="0" width="44" height="32" rx="4" fill="#173859" stroke="#35B7C9" stroke-opacity="0.5"/>
+      <circle cx="66" cy="11" r="3" fill="#16A34A"/>
+      <text x="62" y="25" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9">ETH1</text>
+
+      <rect x="108" y="0" width="44" height="32" rx="4" fill="#173859" stroke="#35B7C9" stroke-opacity="0.5"/>
+      <circle cx="120" cy="11" r="3" fill="#35B7C9"/>
+      <text x="116" y="25" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9">SFP+</text>
+
+      <rect x="162" y="0" width="44" height="32" rx="4" fill="#173859" stroke="#2B4C6F"/>
+      <circle cx="174" cy="11" r="3" fill="#F59E0B"/>
+      <text x="170" y="25" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9">RS485</text>
+
+      <rect x="216" y="0" width="100" height="32" rx="4" fill="#087E8B" fill-opacity="0.2" stroke="#087E8B"/>
+      <text x="228" y="20" fill="#35B7C9" font-family="ui-monospace, monospace" font-size="11" font-weight="600">TLS 1.3 OK</text>
+    </g>
+    <text x="382" y="398" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="11">Registry Index: 1,420 active endpoints · 99.98% link availability</text>
+  </g>
+</svg>

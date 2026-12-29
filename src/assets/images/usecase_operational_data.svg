@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" fill="none">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1F36"/>
+      <stop offset="100%" stop-color="#143757"/>
+    </linearGradient>
+    <pattern id="grid3" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg3)"/>
+  <rect width="800" height="600" fill="url(#grid3)"/>
+
+  <!-- Top Plant Source Pills -->
+  <g font-family="ui-monospace, monospace">
+    <rect x="64" y="88" width="204" height="72" rx="8" fill="#102A43" stroke="#2B4C6F" stroke-width="1.5"/>
+    <text x="84" y="116" fill="#35B7C9" font-size="11" font-weight="600">PLANT · MUNICH</text>
+    <text x="84" y="138" fill="#CBD5E1" font-size="12">°C · bar · ISO-UTC</text>
+
+    <rect x="298" y="88" width="204" height="72" rx="8" fill="#102A43" stroke="#2B4C6F" stroke-width="1.5"/>
+    <text x="318" y="116" fill="#35B7C9" font-size="11" font-weight="600">PLANT · STUTTGART</text>
+    <text x="318" y="138" fill="#CBD5E1" font-size="12">kW · mm/s · ISO-UTC</text>
+
+    <rect x="532" y="88" width="204" height="72" rx="8" fill="#102A43" stroke="#2B4C6F" stroke-width="1.5"/>
+    <text x="552" y="116" fill="#35B7C9" font-size="11" font-weight="600">PLANT · MANNHEIM</text>
+    <text x="552" y="138" fill="#CBD5E1" font-size="12">L/min · rpm · ISO-UTC</text>
+  </g>
+
+  <!-- Convergence Lines -->
+  <path d="M 166 160 L 166 196 L 400 196 L 400 222" stroke="#35B7C9" stroke-width="2" stroke-opacity="0.7"/>
+  <path d="M 400 160 L 400 222" stroke="#35B7C9" stroke-width="2"/>
+  <path d="M 634 160 L 634 196 L 400 196" stroke="#35B7C9" stroke-width="2" stroke-opacity="0.7"/>
+  <circle cx="400" cy="222" r="5" fill="#35B7C9"/>
+
+  <!-- Standardized Record Table Card -->
+  <g transform="translate(64, 226)">
+    <rect x="0" y="0" width="672" height="236" rx="10" fill="#102A43" stroke="#35B7C9" stroke-opacity="0.45" stroke-width="1.5"/>
+    <rect x="0" y="0" width="672" height="44" rx="10" fill="#173859"/>
+    <rect x="0" y="32" width="672" height="12" fill="#173859"/>
+    <text x="24" y="28" fill="#FFFFFF" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600">Unified Cross-Plant Operational Schema</text>
+    <text x="536" y="27" fill="#35B7C9" font-family="ui-monospace, monospace" font-size="11">CSV · JSON READY</text>
+
+    <!-- Table Headers -->
+    <g font-family="ui-monospace, monospace" font-size="10" fill="#94A3B8">
+      <text x="24" y="70">TIMESTAMP (UTC)</text>
+      <text x="190" y="70">FACILITY</text>
+      <text x="310" y="70">CATEGORY</text>
+      <text x="438" y="70">VALUE</text>
+      <text x="556" y="70">STATUS</text>
+    </g>
+    <line x1="20" y1="80" x2="652" y2="80" stroke="#2B4C6F"/>
+
+    <!-- Row 1 -->
+    <g font-family="ui-monospace, monospace" font-size="12">
+      <text x="24" y="108" fill="#CBD5E1">2026-12-08 06:42Z</text>
+      <text x="190" y="108" fill="#FFFFFF">Munich-01</text>
+      <text x="310" y="108" fill="#35B7C9">Thermal</text>
+      <text x="438" y="108" fill="#FFFFFF" font-weight="600">71.4 °C</text>
+      <text x="556" y="108" fill="#4ADE80">NORMAL</text>
+    </g>
+    <line x1="20" y1="122" x2="652" y2="122" stroke="#1B3B5A"/>
+
+    <!-- Row 2 -->
+    <g font-family="ui-monospace, monospace" font-size="12">
+      <text x="24" y="150" fill="#CBD5E1">2026-12-08 06:43Z</text>
+      <text x="190" y="150" fill="#FFFFFF">Stuttgart-02</text>
+      <text x="310" y="150" fill="#35B7C9">Power Load</text>
+      <text x="438" y="150" fill="#FFFFFF" font-weight="600">412.0 kW</text>
+      <text x="556" y="150" fill="#4ADE80">NORMAL</text>
+    </g>
+    <line x1="20" y1="164" x2="652" y2="164" stroke="#1B3B5A"/>
+
+    <!-- Row 3 -->
+    <g font-family="ui-monospace, monospace" font-size="12">
+      <text x="24" y="192" fill="#CBD5E1">2026-12-08 06:44Z</text>
+      <text x="190" y="192" fill="#FFFFFF">Mannheim-04</text>
+      <text x="310" y="192" fill="#F59E0B">Pressure</text>
+      <text x="438" y="192" fill="#F59E0B" font-weight="600">8.95 bar</text>
+      <text x="556" y="192" fill="#F59E0B">FLAGGED</text>
+    </g>
+  </g>
+</svg>
